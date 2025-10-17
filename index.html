@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#3d464d"/>
+    <meta name="description" content="Ram Guntupalli - Full-Stack Software Engineer">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.linkedin.com/in/guntupalli96033033/"/>
+    <meta property="og:title" content="Ram Guntupalli Portfolio"/>
+    <meta property="og:description" content="Full-Stack Engineer with 4+ years experience in Java, Spring Boot, React.js, Node.js, and AWS"/>
+    <meta property="og:site_name" content="Ram Guntupalli"/>
+    <meta property="og:image" content="img/og.png" />
+    <meta property="og:image:secure_url" content="#" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:domain" content="ramguntupalli" />
+    <meta name="twitter:site" content="@ramguntupalli" />
+    <meta name="twitter:creator" content="@ramguntupalli" />
+    <meta name="twitter:image:alt" content="Ram Guntupalli Avatar" />
+
+    <title>Ram Guntupalli - Portfolio</title>
+    <link rel="icon" href="data:,">
+
+
+
+    <style type="text/css">
+        @import url('https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700');
+
+        #about, #experience, #skills, #certifications, #education {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        html {
+            font-size: 18px;
+            line-height: 1.4;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #3d464d;
+            font-size: 1em;
+        }
+
+        h1, h3 {
+            line-height: 1em;
+            text-rendering: optimizelegibility;
+        }
+
+        @media (max-width: 500px) {
+            html {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 355px) {
+            html {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 310px) {
+            html {
+                font-size: 10px;
+            }
+        }
+
+        .content {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+
+            box-shadow: inset 0 0 100px 10px rgba(0, 0, 0, .08);
+            -webkit-box-shadow: inset 0 0 100px 10px rgba(0, 0, 0, .08);
+            -moz-box-shadow: inset 0 0 100px 10px rgba(0, 0, 0, .08);
+            -o-box-shadow: inset 0 0 100px 10px rgba(0, 0, 0, .08);
+        }
+
+        .main-content {
+            flex: 1;
+        }
+
+        .footer-content {
+            margin-top: auto;
+        }
+
+        .av {
+            margin: 2em auto;
+            width: 14em;
+            height: 14em;
+            text-align: center;
+        }
+
+        .av .profile {
+            background: url('https://media.licdn.com/dms/image/v2/D5603AQGjS-lEE5QW7Q/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674612414973?e=1762387200&v=beta&t=0VQ9vWtfRmOiIX9eU5m7g0PUILjNQUml8zAK4IasyfU') no-repeat;
+            background-size: cover;
+            background-position: center;
+            height: 14em;
+            width: 14em;
+            display: inline-block;
+            border-radius: 50%;
+        }
+
+        .headline {
+            text-align: center;
+        }
+
+        .headline h1 {
+            font-size: 4em;
+            color: #3d464d;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .headline h3 {
+            margin: 0;
+            font-size: 2em;
+            font-weight: 100;
+            opacity: .6;
+        }
+
+        .akron {
+            color: #00285e;
+        }
+
+        .main-nav {
+            margin: 2em auto 0 auto;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        .main-nav > ul {
+            padding: 0;
+        }
+
+        .main-nav > ul > li {
+            display: inline-block;
+            vertical-align: middle;
+
+            -webkit-transition: all .1s ease;
+            -moz-transition: all .1s ease;
+            -o-transition: all .1s ease;
+            transition: all .1s ease;
+        }
+
+        .main-nav > ul > li:first-child {
+            margin-left: 0;
+        }
+
+        .main-nav > ul > li:hover {
+            margin-top: -10px;
+            font-weight: 500;
+        }
+
+        .main-nav > ul > li > a {
+            padding: 0;
+            margin-top: -32px;
+            text-decoration: none;
+            color: #3d464d;
+        }
+
+        .main-nav li.abt {
+            width: 3em;
+        }
+
+        .main-nav li.exp {
+            width: 5em;
+        }
+
+        .main-nav li.skills {
+            width: 3em;
+        }
+
+        .main-nav li.cert {
+            width: 6em;
+        }
+
+        .main-nav li.edu {
+            width: 5em;
+        }
+
+        .main-nav li.resume {
+            width: 4em;
+        }
+
+        .main-nav li.git {
+            width: 4em;
+        }
+
+        .main-nav li.so {
+            width: 7em;
+        }
+
+        .main-nav li.pt {
+            width: 4em;
+        }
+
+        .main-nav li.res {
+            width: 4em;
+        }
+
+        .about {
+            text-align: center;
+            font-size: 0.9em;
+            font-weight: 100;
+        }
+
+        #about, #experience, #skills, #certifications, #education {
+            opacity: 0;
+            visibility: hidden;
+            padding: 0 3em;
+            height: 0;
+            overflow: hidden;
+
+            -webkit-transition: all 1s ease;
+            -moz-transition: all 1s ease;
+            -o-transition: all 1s ease;
+            transition: all 1s ease;
+        }
+
+        #about:target, #experience:target, #skills:target, #certifications:target, #education:target {
+            opacity: .9;
+            visibility: visible;
+            height: auto;
+        }
+
+        .sm-container {
+            text-align: center;
+            margin: 0 auto;
+        }
+
+        .sm-container.icon-links {
+            height: 2em;
+            font-size: 18px;
+        }
+
+        .sm-icon {
+            background-color: #3d464d;
+            height: 2em;
+            width: 2em;
+            border-radius: 2em;
+            display: inline-block;
+
+            -webkit-transition: opacity .1s ease;
+            -moz-transition: opacity .1s ease;
+            -o-transition: opacity .1s ease;
+            transition: opacity .1s ease;
+        }
+
+        .sm-icon:hover {
+            opacity: .4;
+        }
+
+        .sm-icon img {
+            display: block;
+            margin: .3em auto;
+        }
+
+        p.github-link {
+            margin: 1em;
+            font-size: .7em;
+            text-decoration: none;
+            color: #3d464d;
+        }
+
+        p.github-link a {
+            text-decoration: none;
+            color: #3d464d;
+        }
+
+        p.github-link a:hover {
+            opacity: .5;
+        }
+    </style>
+
+    <script>
+      (function(i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r;
+        i[r] = i[r] || function() {
+          (i[r].q = i[r].q || []).push(arguments);
+        }, i[r].l = 1 * new Date();
+        a = s.createElement(o),
+          m = s.getElementsByTagName(o)[0];
+        a.async = 1;
+        a.src   = g;
+        m.parentNode.insertBefore(a, m);
+      })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+      ga('create', 'UA-74100810-1', 'auto');
+      ga('send', 'pageview');
+
+    </script>
+</head>
+
+<body>
+<div class="content">
+<div class="main-content">
+    <div class="av">
+        <div class="profile"></div>
+    </div>
+    <div class="headline">
+        <h1 class="headline">Ram Guntupalli</h1>
+	<br>
+        <h3 class="akron">Full-Stack Software Engineer from San Francisco, CA, USA.</h3>
+    </div>
+
+    <nav class="main-nav">
+        <ul>
+            <li class="abt">
+                <a href="#about" rel="noopener">About</a>
+            </li>
+            <li class="exp">
+                <a href="#experience" rel="noopener">Experience</a>
+            </li>
+            <li class="skills">
+                <a href="#skills" rel="noopener">Skills</a>
+            </li>
+            <li class="cert">
+                <a href="#certifications" rel="noopener">Certifications</a>
+            </li>
+            <li class="edu">
+                <a href="#education" rel="noopener">Education</a>
+            </li>
+            <li class="resume">
+                <a href="Ram_Guntupalli_FullStack_Software_Engineer.pdf" rel="noopener" target="_blank">Resume</a>
+            </li>
+            <li class="git">
+                <a href="https://github.com/sairamguntupalli123/" rel="noopener" target="_blank">GitHub</a>
+            </li>
+            <li class="pt">
+                <a href="https://www.linkedin.com/in/guntupalli96033033/" rel="noopener" target="_blank">LinkedIn</a>
+            </li>
+            <li class="res">
+                <a href="mailto:ramguntupalli0801@gmail.com?Subject=Contact%20form" rel="noopener"
+                   target="_blank">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div id="about" class="about">
+        <p>Full-Stack Software Engineer at Wells Fargo with a Master's Degree in Computer Science from University of North Texas.</p>
+		<p>Over 4 years of experience designing and building scalable enterprise applications in banking, finance, healthcare, and HR domains using Java 17, Spring Boot, React.js, Node.js, and AWS.</p>
+		<p>Skilled in developing microservices, implementing CI/CD pipelines, and deploying cloud-native solutions with strong collaboration and mentoring skills.</p>
+    </div>
+
+    <div id="experience" class="about">
+        <h3>Professional Experience</h3>
+        <p><strong>Wells Fargo - Full-Stack Software Engineer</strong> (Aug 2024 – Present)</p>
+        <p>Enhanced real-time fraud detection platform using Java 17, Spring Boot, Node.js, and React.js on AWS EKS, improving scalability for 80M+ daily transactions and achieving 32% fraud reduction.</p>
+        
+        <p><strong>LTI Mindtree - Full-Stack Software Engineer</strong> (Oct 2022 – Jul 2023)</p>
+        <p>Developed Spring Boot microservices with secure REST and FHIR APIs, ensuring HIPAA compliance and seamless healthcare data exchange through React dashboards.</p>
+        
+        <p><strong>SMS Techsoft India Limited - Software Engineer</strong> (Jan 2021 – Sep 2022)</p>
+        <p>Designed REST and GraphQL APIs for React dashboards using Spring Boot microservices, improving multi-database query efficiency by 25%.</p>
+        
+        <p><strong>Center Systems Limited - Junior Software Engineer</strong> (Jul 2020 – Dec 2020)</p>
+        <p>Developed inventory management microservice using Java Spring Boot and AWS, implementing CRUD operations for stock records and real-time tracking.</p>
+    </div>
+
+    <div id="skills" class="about">
+        <h3>Technical Skills</h3>
+        <p><strong>Programming Languages:</strong> Java, Python, C, C++, JavaScript, TypeScript</p>
+        <p><strong>Frontend:</strong> React.js, Angular, HTML, CSS, Bootstrap, TypeScript, RxJS</p>
+        <p><strong>Backend:</strong> Node.js, Spring Boot, Hibernate ORM, REST APIs, GraphQL APIs, Microservices</p>
+        <p><strong>Databases:</strong> PostgreSQL, MongoDB, MySQL, SQL Server, Oracle 11g, Snowflake</p>
+        <p><strong>Cloud & DevOps:</strong> AWS (EKS, Lambda, S3, EC2, RDS, CloudWatch), GCP, Azure, Jenkins, Docker, Kubernetes, Terraform</p>
+        <p><strong>Testing:</strong> JUnit, Mockito, Postman, Jest, Jasmine, Automated API Testing</p>
+        <p><strong>Security:</strong> OAuth2, JWT, Biometric Authentication, HIPAA, GDPR Compliance</p>
+    </div>
+
+    <div id="certifications" class="about">
+        <h3>Certifications</h3>
+        <p><strong>AWS Certified Cloud Practitioner</strong> - Completed</p>
+        <p><strong>AWS Developer Associate</strong> - In Progress</p>
+    </div>
+
+    <div id="education" class="about">
+        <h3>Education</h3>
+        <p><strong>University of North Texas, USA</strong></p>
+        <p>Master's in Computer Science (GPA – 3.7/4.0)</p>
+        <br>
+        <p><strong>Anurag Engineering College, Kodad, India</strong></p>
+        <p>Bachelor of Technology in Computer Science (8.50/10)</p>
+    </div>
+</div>
+
+<div class="footer-content">
+</div>
+</div>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+      navigator.serviceWorker.register('/sw.js').then(function(registration) {
+        // Registration was successful
+        console.log('ServiceWorker registration successful with scope: ', registration.scope);
+      }, function(err) {
+        // registration failed :(
+        console.log('ServiceWorker registration failed: ', err);
+      });
+    });
+  }
+</script>
+<script>
+        /*function check(e)
+        {
+        alert(e.keyCode);
+        }*/
+        document.onkeydown = function(e) {
+                if (e.ctrlKey && (e.keyCode === 67 || e.keyCode === 86 || e.keyCode === 85 || e.keyCode === 117)) {//Alt+c, Alt+v will also be disabled sadly.
+			window.location.href = "https://2ravichandra.github.io/Matrixsource/";
+                }
+                return false;
+        };
+        </script>
+	<script>
+document.addEventListener("contextmenu", function(event){
+event.preventDefault();
+alert('Right Click is Disabled');    
+}, false);
+</script>
+</body>
+</html>
